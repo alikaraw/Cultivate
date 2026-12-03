@@ -34,11 +34,12 @@
 }
 
 .online .FriendListItemStatus {
-    color: darkgreen;
+    color: rgb(3, 85, 3);
 }
 
 .ingame .FriendListItemStatus {
-    color: var(--cultivate-blue);
+    /* color: var(--cultivate-blue); */
+    color: blue;
 }
 
 .offline *{

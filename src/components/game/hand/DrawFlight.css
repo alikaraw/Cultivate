@@ -1,0 +1,34 @@
+.DrawFlight {
+    position: fixed;
+    z-index: 30;
+    pointer-events: none;
+    perspective: 1800px;
+    transition: left 0.45s ease, top 0.45s ease;
+}
+
+.DrawFlightSpin {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.5s 0.25s;
+}
+
+.DrawFlight.isFlipped .DrawFlightSpin {
+    transform: rotateY(-180deg);
+}
+
+.DrawFlightBack,
+.DrawFlightFace {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    backface-visibility: hidden;
+    border-radius: calc(var(--br) * 0.25);
+}
+
+.DrawFlightFace {
+    transform: rotateY(180deg);
+}

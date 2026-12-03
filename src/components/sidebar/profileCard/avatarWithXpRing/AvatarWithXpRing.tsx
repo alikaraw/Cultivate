@@ -20,9 +20,9 @@ const ROTATION = 90 + GAP_DEGREE / 2;
 const STROKE_DASH_ARRAY = `${VISIBLE_LENGTH} ${CIRCUMFERENCE}`;
 
 export default function AvatarWithXpRing({
-    currentXp = 1000,
+    currentXp = 500,
     maxXP = 1000,
-    level = 1234,
+    level = 1,
     avatar = "/assets/blank_profile1.png",
 }) {
     return (

@@ -1,5 +1,5 @@
 .navbarWrapper {
-    padding: clamp(0.75rem, 0.5vw, 0.75rem);
+    padding: clamp(0.60rem, 2vw, 0.75rem);
     background-color: var(--a-bg0);
     display: flex;
     justify-content: center;

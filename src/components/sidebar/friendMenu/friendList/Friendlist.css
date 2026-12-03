@@ -12,13 +12,13 @@
     text-transform: uppercase;
     font-size: var(--font-md);
     font-weight: bold;
-
+    margin: 0.2rem 0;
 }
 
 .friendListSection {
     display: flex;
     flex-direction: column;
-    padding-right: 0.2rem;
+    padding-right: 0.5rem;
     gap: 2px;
 }
 

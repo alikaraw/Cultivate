@@ -2,7 +2,7 @@
     GENERAL 
 */
 .avatarWithXpRing_wrapper {
-    --avatar-size: 90px;
+    --avatar-size: clamp(70px, 5vw, 90px);
     position: relative;
     width: var(--avatar-size);
     height: var(--avatar-size);
@@ -110,7 +110,7 @@
     font-size: 1.05rem;
     text-align: center;
 }
-
+/* 
 @media (max-width: 1400px) {
     .avatarWithXpRing_wrapper {
         --avatar-size: 70px;
@@ -127,4 +127,4 @@
     .avatarWithXpRing_badgeWrapper {
         bottom: -12px;
     }
-}
+} */

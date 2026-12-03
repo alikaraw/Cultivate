@@ -1,0 +1,48 @@
+.HandCard {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: none;
+  width: 10.9375rem;
+  aspect-ratio: 1081 / 1489;
+  margin-inline: -1.85rem;
+  position: relative;
+  z-index: var(--z);
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  transform-origin: center 92%;
+  transform: translateY(var(--drop, 0rem)) rotate(var(--tilt, 0deg));
+  transition: transform 200ms ease;
+}
+
+.HandCard:first-child {
+  margin-left: 0;
+}
+
+.HandCard:last-child {
+  margin-right: 0;
+}
+
+.HandCard img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  border-radius: calc(var(--br) * 0.22);
+}
+
+.HandCard:hover,
+.HandCard:focus-visible {
+  transform: translateY(calc(var(--drop, 0rem) - 2.6rem)) rotate(var(--tilt, 0deg));
+  z-index: 8;
+  outline: none;
+}
+
+.HandCard.isDragging,
+.HandCard.isDragging:hover {
+  opacity: 0.35;
+  transform: translateY(var(--drop, 0rem)) rotate(var(--tilt, 0deg));
+  z-index: 1;
+}

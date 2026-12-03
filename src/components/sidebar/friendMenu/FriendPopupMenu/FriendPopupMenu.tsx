@@ -1,4 +1,4 @@
-import { BsPersonCircle } from "react-icons/bs";
+import { BiSolidUserPlus,  BiSolidMessage, BiSolidUserCircle , BiBlock} from "react-icons/bi";
 
 import { useLayoutEffect, useRef, useState } from "react";
 import type { PopupPosition } from '../../../../types/PopupPosition';
@@ -53,16 +53,20 @@ export default function FriendPopupMenu({position} : FriendPopupMenuProps) {
             >
                 
             <div>
-                <span>Invite to lobby</span>
+                <BiSolidUserPlus/>
+                <span>Invite to Lobby</span>
             </div>
             <div>
-                <span>View profile</span>
+                <BiSolidMessage/>
+                <span>Send Message</span>
             </div>
             <div>
+                <BiSolidUserCircle/>
+                <span>View Profile</span>
+            </div>
+            <div className="RedOption">
+                <BiBlock/>
                 <span>Remove friend</span>
-            </div>
-            <div>
-                <span>Block user</span>
             </div>
         </div>
     );

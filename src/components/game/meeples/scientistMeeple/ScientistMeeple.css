@@ -1,0 +1,23 @@
+.scientist-meeple-svg {
+    overflow: visible;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.scientist-meeple-svg .shine-effect {
+    will-change: opacity, transform;
+    transform: translateX(-20px);
+    transform-origin: 60px 61px;
+    /* overflow: hidden; */
+}
+
+.scientist-meeple-svg.animating .shine-effect {
+    animation: scientistShine 0.7s ease-in-out;
+}
+
+@keyframes scientistShine {
+    0% { opacity: 0.5; transform: translateX(-20px); }
+    40% { opacity: 1; transform: translateX(60px); }
+    100% { opacity: 0.5; transform: translateX(-20px); }
+}

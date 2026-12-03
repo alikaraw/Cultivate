@@ -1,0 +1,51 @@
+.BankItemWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: max-content;
+    padding: 0.15rem 0.3rem;
+    gap: 0.25rem;
+}
+
+.MeepleAvatarWrapper {
+    position: relative;
+    width: 2.45rem;
+}
+
+.MeepleAvatarWrapper svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.MeepleCount {
+    position: absolute;
+    right: -0.55rem;
+    bottom: -0.2rem;
+    padding: 0.08rem 0.28rem;
+    border-radius: var(--br);
+    background: var(--background-800);
+    color: var(--text-50);
+    font-size: var(--font-sm);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
+
+.MeepleName {
+    margin: 0;
+    font-size: var(--font-sm);
+    white-space: nowrap;
+    font-weight: 600;
+    line-height: 1.05;
+    text-align: center;
+    color: var(--text-800);
+}
+
+.meeple-details.vague {
+    margin: 0;
+    font-size: var(--font-xs);
+    line-height: 1.1;
+    text-align: center;
+    color: var(--text-600);
+}

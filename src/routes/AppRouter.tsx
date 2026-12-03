@@ -9,6 +9,8 @@ import Play from "../pages/Play/Play"
 import Profile from "../pages/Profile/Profile"
 import Store from "../pages/Store/Store"
 
+import Game from "../pages/Game/Game";
+
 export default function AppRouter() {
   return (
     <BrowserRouter>
@@ -27,6 +29,8 @@ export default function AppRouter() {
           <Route path="/profile" element={<Profile />} />
           <Route path="/play" element={<Play />} />
         </Route>
+
+        <Route path="/game" element={<Game />} />
       </Routes>
     </BrowserRouter>
   );

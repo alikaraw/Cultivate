@@ -1,7 +1,29 @@
 .FriendPopupMenuWrapper {
+    font-size: var(--font-lg);
+    font-weight: bold;
     position: fixed;
-    background: white;
-    padding: 1rem 1.5rem;
-    border: black 2px solid;
-    border-radius: 0.5rem;
+    background: var(--a-bg1);
+    border: var(--a-bg7) 2px solid;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.FriendPopupMenuWrapper > div {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+
+.FriendPopupMenuWrapper > div:hover{
+    cursor: pointer;
+    background: var(--a-bg3);
+}
+
+.FriendPopupMenuWrapper svg {
+    font-size: var(--font-xxl);
+}
+
+.RedOption > * {
+    color: var(--cultivate-red);
 }

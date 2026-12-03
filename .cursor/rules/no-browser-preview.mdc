@@ -1,0 +1,21 @@
+---
+description: Never open the site or show a visual preview of changes
+alwaysApply: true
+---
+
+# No browser preview
+
+Ali watches the running app live on a second screen. Do not open the site or produce a preview of UI changes.
+
+- Do not start a browser, navigate to localhost, or use browser tools to view the app.
+- Do not take screenshots, capture the page, or describe a visual preview of the result.
+- After a UI change, say what you changed in code and stop. Ali will check it on the live screen.
+- Tests, typecheck, and lint are fine. Visual verification in a browser is not.
+
+```markdown
+<!-- ❌ BAD -->
+I'll open the app and screenshot the board so you can see the tile change.
+
+<!-- ✅ GOOD -->
+Updated BoardTile spacing in BoardTile.css. Check it on your live screen.
+```

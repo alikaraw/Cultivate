@@ -1,0 +1,20 @@
+.PlayPile {
+  width: 11.25rem;
+  aspect-ratio: 1081 / 1489;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 3px dashed var(--background-700);
+  border-radius: calc(var(--br) * 0.35);
+  background: var(--a-bg0);
+  color: var(--background-800);
+  font-size: var(--font-sm);
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+}
+
+.PlayPile:hover {
+  border-color: var(--cultivate-green);
+  background: var(--a-bg1);
+}

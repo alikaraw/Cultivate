@@ -1,0 +1,23 @@
+.DrawPile {
+    position: relative;
+    width: 11.25rem;
+    aspect-ratio: 1081 / 1489;
+    flex-shrink: 0;
+}
+
+.DrawPileCard {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: calc(var(--br) * 0.25);
+    box-shadow: 0 0.2rem 0.45rem var(--overlay);
+}
+
+.DrawPileEmpty {
+    width: 100%;
+    height: 100%;
+    border: 3px dashed var(--background-700);
+    border-radius: calc(var(--br) * 0.35);
+    background: var(--a-bg0);
+}

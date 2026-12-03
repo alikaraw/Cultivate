@@ -1,0 +1,56 @@
+{
+    "boardBackground": "Board.svg",
+    "outline": "RoomOutline.svg",
+    "fill": "RoomFill.svg",
+    "fillColor": "#9A7C64",
+    "exit": "Stairs.svg",
+    "normalRoom": {
+        "item1": { "width": "xm", "height": "lg", "files": ["Lamp_1.svg", "Lamp_2.svg", "Lamp_3.svg", "Lamp_4.svg", "Lamp_5.svg"] },
+        "item2": { "width": "md", "height": "sm", "files": ["DoubleCupboard.svg"] },
+        "item3": { "width": "lg", "height": "md", "files": ["SingleBed_1.svg", "SingleBed_2.svg", "SingleBed_3.svg", "SingleBed_4.svg", "SingleBed_5.svg"] }
+    },
+    "specialRoom": {
+        "Youth": {
+            "item1": { "width": "xm", "height": "lg", "files": ["TvConsole.svg"] },
+            "item2": { "width": "lg", "height": "lg", "files": ["DoubleBed.svg"] },
+            "item3": { "width": "xm", "height": "lg", "files": ["ShapeDesk.svg"] },
+            "item4": { "width": "xm", "height": "lg", "files": ["Lamp_1.svg"] }
+        },
+        "Drifter": {
+            "item1": { "width": "sm", "height": "sm", "files": ["SingleCupboard.svg"] },
+            "item2": { "width": "lg", "height": "lg", "files": ["DoubleBed.svg"] },
+            "item3": { "width": "sm", "height": "lg", "files": ["Barrel.svg"] },
+            "item4": { "width": "xm", "height": "lg", "files": ["Lamp_2.svg"] }
+        },
+        "Activist": {
+            "item1": { "width": "md", "height": "md", "files": ["Signs.svg"] },
+            "item2": { "width": "lg", "height": "lg", "files": ["DoubleBed.svg"] },
+            "item3": { "width": "xm", "height": "lg", "files": ["Lamp_3.svg"] },
+            "item4": { "width": "xm", "height": "lg", "files": ["ShapeDesk.svg"] }
+        },
+        "Academic": {
+            "item1": { "width": "md", "height": "md", "files": ["Bookshelf.svg"] },
+            "item2": { "width": "lg", "height": "lg", "files": ["DoubleBed.svg"] },
+            "item3": { "width": "xm", "height": "lg", "files": ["ShapeDesk.svg"] },
+            "item4": { "width": "xm", "height": "lg", "files": ["Lamp_1.svg"] }
+        },
+        "Scientist": {
+            "item1": { "width": "md", "height": "md", "files": ["BeakersDesk.svg"] },
+            "item2": { "width": "lg", "height": "lg", "files": ["DoubleBed.svg"] },
+            "item3": { "width": "xm", "height": "lg", "files": ["PaperDesk.svg"] },
+            "item4": { "width": "xm", "height": "lg", "files": ["Lamp_4.svg"] }
+        },
+        "Politician": {
+            "item1": { "width": "md", "height": "lg", "files": ["DrawerDesk.svg"] },
+            "item2": { "width": "lg", "height": "lg", "files": ["DoubleBed.svg"] },
+            "item3": { "width": "xm", "height": "lg", "files": ["DoubleSofa.svg"] },
+            "item4": { "width": "xm", "height": "lg", "files": ["Lamp_5.svg"] }
+        },
+        "Celebrity": {
+            "item1": { "width": "sm", "height": "md", "files": ["DirectorChair.svg"] },
+            "item2": { "width": "lg", "height": "lg", "files": ["DoubleBed.svg"] },
+            "item3": { "width": "xm", "height": "lg", "files": ["DoubleSofa.svg"] },
+            "item4": { "width": "xm", "height": "lg", "files": ["Lamp_5.svg"] }
+        }
+    }
+}

@@ -65,7 +65,7 @@ export default function FriendList({ onFriendClick }: FriendListProps) {
         ))}
       </div>
 
-      <p>Offline · {OFFLINE_FRIENDS.length}</p>
+      <p style={{color:"gray"}}>Offline · {OFFLINE_FRIENDS.length}</p>
       <div className="friendListSection">
         {OFFLINE_FRIENDS.map((username) => (
           <FriendlistItem
